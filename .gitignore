@@ -1,0 +1,6 @@
+# Files created by the do-files
+*.dta
+*.log
+data/out/
+data/figures/
+data/Table/
